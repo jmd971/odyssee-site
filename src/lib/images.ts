@@ -68,6 +68,24 @@ export const IMAGES = {
     alt: 'Robe longue rose fuchsia à encolure américaine bordée d’un tissu imprimé bleu, portée dans une allée de jardin tropical',
     credit: 'Pièce GlamEthnik',
   },
+  robeWaxGlamEthnik: {
+    src: '/images/robe-wax-glamethnik.jpg',
+    alt: 'Robe en wax à motif d’étoiles rouge, orange et or, manches bouffantes et décolleté croisé, présentée dans la boutique de Jarry',
+    credit: 'Pièce GlamEthnik',
+  },
+  bouclesCuirSando: {
+    src: '/images/boucles-cuir-sando.jpg',
+    alt: 'Grandes boucles d’oreilles rondes en cuir rouge ornées de paillettes dorées, de la créatrice SANDO',
+    credit: 'Créatrice SANDO',
+  },
+  ensembleDosNuShort: {
+    src: '/images/ensemble-dos-nu-short-sand-beach.jpg',
+    alt: 'Dos nu noué en coton bleu clair et short assorti, portés avec un cabas Sand Beach dans la boutique de Jarry',
+  },
+  sacSandBeach: {
+    src: '/images/sac-sand-beach.jpg',
+    alt: 'Grand cabas bleu délavé à franges avec un cœur léopard et l’inscription Sand Beach en doré',
+  },
   robeVichyBleue: {
     src: '/images/robe-vichy-bleue-colliers-rouges.jpg',
     alt: 'Robe ample en vichy bleu et blanc à épaules dénudées, portée avec un collier pompon et un sautoir rouges au bord d’une piscine',

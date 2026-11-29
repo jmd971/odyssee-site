@@ -15,7 +15,8 @@ export type Piece = {
   visuel: Visuel
   /** En euros, TTC. */
   prix: number
-  tailles: string
+  /** Absent quand la taille n'a pas été donnée : on ne l'invente pas. */
+  tailles?: string
   createur?: string
   description: string
   /** Accessoires portés sur la photo et vendus séparément. */
@@ -23,6 +24,47 @@ export type Piece = {
 }
 
 export const NOUVEAUTES: Piece[] = [
+  {
+    id: 'robe-wax-glamethnik',
+    nom: 'Robe unique en wax',
+    visuel: IMAGES.robeWaxGlamEthnik,
+    prix: 120,
+    tailles: 'Taille 38/40',
+    createur: 'GlamEthnik',
+    description:
+      'Robe en wax à motif d’étoiles rouge, orange et or, de la marque GlamEthnik. Pièce unique.',
+  },
+  {
+    id: 'boucles-cuir-sando',
+    nom: 'Boucles d’oreilles en cuir',
+    visuel: IMAGES.bouclesCuirSando,
+    prix: 59,
+    createur: 'SANDO',
+    description:
+      'Grandes boucles rondes en cuir rouge à paillettes dorées, de la créatrice SANDO (@sando.bijou).',
+  },
+  {
+    id: 'dos-nu-coton',
+    nom: 'Dos nu en coton',
+    visuel: IMAGES.ensembleDosNuShort,
+    prix: 48,
+    description: 'Dos nu noué en coton bleu clair. Se porte avec le short assorti.',
+  },
+  {
+    id: 'short-bleu-clair',
+    nom: 'Short',
+    visuel: IMAGES.ensembleDosNuShort,
+    prix: 54,
+    description: 'Short bleu clair, assorti au dos nu en coton.',
+  },
+  {
+    id: 'sac-sand-beach',
+    nom: 'Sac Sand Beach',
+    visuel: IMAGES.sacSandBeach,
+    prix: 65,
+    description:
+      'Grand cabas bleu délavé à franges, cœur léopard et inscription « Sand Beach » en doré.',
+  },
   {
     id: 'robe-vichy-bleue',
     nom: 'Robe vichy bleue',
