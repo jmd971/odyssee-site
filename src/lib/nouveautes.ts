@@ -17,6 +17,8 @@ export type Piece = {
   prix: number
   /** Absent quand la taille n'a pas été donnée : on ne l'invente pas. */
   tailles?: string
+  /** Genre du nom, pour les messages WhatsApp (« la robe », « le dos nu »). Féminin par défaut. */
+  genre?: 'm' | 'f'
   createur?: string
   description: string
   /** Accessoires portés sur la photo et vendus séparément. */
@@ -46,24 +48,15 @@ export const NOUVEAUTES: Piece[] = [
   {
     id: 'dos-nu-coton',
     nom: 'Dos nu en coton',
+    genre: 'm',
     visuel: IMAGES.ensembleDosNuShort,
     prix: 48,
-    description: 'Dos nu noué en coton bleu clair. Se porte avec le short assorti.',
-  },
-  {
-    id: 'short-bleu-clair',
-    nom: 'Short',
-    visuel: IMAGES.ensembleDosNuShort,
-    prix: 54,
-    description: 'Short bleu clair, assorti au dos nu en coton.',
-  },
-  {
-    id: 'sac-sand-beach',
-    nom: 'Sac Sand Beach',
-    visuel: IMAGES.sacSandBeach,
-    prix: 65,
     description:
-      'Grand cabas bleu délavé à franges, cœur léopard et inscription « Sand Beach » en doré.',
+      'Dos nu noué en coton bleu clair, présenté avec le short assorti et le cabas Sand Beach (cœur léopard, inscription dorée).',
+    accessoires: [
+      { nom: 'Short', prix: 54 },
+      { nom: 'Sac Sand Beach', prix: 65 },
+    ],
   },
   {
     id: 'robe-vichy-bleue',

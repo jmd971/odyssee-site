@@ -82,10 +82,6 @@ export const IMAGES = {
     src: '/images/ensemble-dos-nu-short-sand-beach.jpg',
     alt: 'Dos nu noué en coton bleu clair et short assorti, portés avec un cabas Sand Beach dans la boutique de Jarry',
   },
-  sacSandBeach: {
-    src: '/images/sac-sand-beach.jpg',
-    alt: 'Grand cabas bleu délavé à franges avec un cœur léopard et l’inscription Sand Beach en doré',
-  },
   robeVichyBleue: {
     src: '/images/robe-vichy-bleue-colliers-rouges.jpg',
     alt: 'Robe ample en vichy bleu et blanc à épaules dénudées, portée avec un collier pompon et un sautoir rouges au bord d’une piscine',

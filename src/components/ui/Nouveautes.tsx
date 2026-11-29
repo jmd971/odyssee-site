@@ -62,7 +62,7 @@ export function Nouveautes({ pieces }: { pieces: Piece[] }) {
                       <li key={acc.nom} className="flex items-baseline justify-between gap-4 font-sans text-sm">
                         <a
                           href={whatsappAvec(
-                            `Bonjour Béatrice, j’ai vu le ${acc.nom.toLowerCase()} à ${acc.prix} € sur le site, porté avec la ${piece.nom.toLowerCase()}. Est-il encore disponible ?`,
+                            `Bonjour Béatrice, j’ai vu le ${acc.nom.toLowerCase()} à ${acc.prix} € sur le site, porté avec ${piece.genre === 'm' ? 'le' : 'la'} ${piece.nom.toLowerCase()}. Est-il encore disponible ?`,
                           )}
                           className="text-blanc-casse/80 underline underline-offset-4 decoration-blanc-casse/30 hover:text-or hover:decoration-or transition-colors"
                         >
@@ -77,7 +77,7 @@ export function Nouveautes({ pieces }: { pieces: Piece[] }) {
 
               <a
                 href={whatsappAvec(
-                  `Bonjour Béatrice, j’ai vu la ${piece.nom.toLowerCase()} à ${piece.prix} € sur le site. Est-elle encore disponible ?`,
+                  `Bonjour Béatrice, j’ai vu ${piece.genre === 'm' ? 'le' : 'la'} ${piece.nom.toLowerCase()} à ${piece.prix} € sur le site. Est-${piece.genre === 'm' ? 'il' : 'elle'} encore disponible ?`,
                 )}
                 className="btn-primary inline-block mt-6"
               >
