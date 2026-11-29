@@ -43,9 +43,11 @@ export function Nouveautes({ pieces }: { pieces: Piece[] }) {
                 <h3 className="font-serif text-2xl text-blanc-casse">{piece.nom}</h3>
                 <p className="font-serif text-2xl text-or whitespace-nowrap">{piece.prix} €</p>
               </div>
-              <p className="font-sans text-xs uppercase tracking-widest text-blanc-casse/50 mt-1">
-                {piece.tailles}
-              </p>
+              {piece.tailles && (
+                <p className="font-sans text-xs uppercase tracking-widest text-blanc-casse/50 mt-1">
+                  {piece.tailles}
+                </p>
+              )}
               <p className="font-sans text-sm text-blanc-casse/70 leading-relaxed mt-4">
                 {piece.description}
               </p>
@@ -116,7 +118,7 @@ export function NouveautesApercu({ pieces }: { pieces: Piece[] }) {
         </div>
 
         <div className="grid grid-cols-2 gap-4 md:gap-8">
-          {pieces.map((piece) => (
+          {pieces.slice(0, 4).map((piece) => (
             <article key={piece.id}>
               <Link href={`/boutique#${piece.id}`} className="group block">
                 <div className="relative aspect-[3/4] overflow-hidden">
