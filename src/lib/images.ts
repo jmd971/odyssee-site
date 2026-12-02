@@ -68,6 +68,18 @@ export const IMAGES = {
     alt: 'Robe longue rose fuchsia à encolure américaine bordée d’un tissu imprimé bleu, portée dans une allée de jardin tropical',
     credit: 'Pièce GlamEthnik',
   },
+  chemiseAileBleuCiel: {
+    src: '/images/chemise-bleu-ciel.jpg',
+    alt: 'Chemise bleu ciel à manches longues, épaule ornée d’une aile en perles, portée avec un jean et un sac bleu dans la boutique',
+  },
+  chemiseAileBlanche: {
+    src: '/images/chemise-blanc.jpg',
+    alt: 'Chemise blanche à manches longues, épaule ornée d’une aile en perles, portée avec un jean et un sac blanc dans la boutique',
+  },
+  chemiseAileNoire: {
+    src: '/images/chemise-noir.jpg',
+    alt: 'Chemise noire à manches longues, épaules ornées d’ailes en perles blanches, portée avec un jean et un sac noir dans la boutique',
+  },
   robeWaxGlamEthnik: {
     src: '/images/robe-wax-glamethnik.jpg',
     alt: 'Robe en wax à motif d’étoiles rouge, orange et or, manches bouffantes et décolleté croisé, présentée dans la boutique de Jarry',

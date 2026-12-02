@@ -19,6 +19,8 @@ export type Piece = {
   tailles?: string
   /** Genre du nom, pour les messages WhatsApp (« la robe », « le dos nu »). Féminin par défaut. */
   genre?: 'm' | 'f'
+  /** Une même pièce en plusieurs coloris : une photo par coloris, `visuel` sert d'aperçu. */
+  coloris?: { nom: string; visuel: Visuel }[]
   createur?: string
   description: string
   /** Accessoires portés sur la photo et vendus séparément. */
@@ -26,6 +28,20 @@ export type Piece = {
 }
 
 export const NOUVEAUTES: Piece[] = [
+  {
+    id: 'chemise-aile-perlee',
+    nom: 'Chemise à épaule ornée',
+    visuel: IMAGES.chemiseAileBleuCiel,
+    prix: 109,
+    tailles: 'Taille unique',
+    coloris: [
+      { nom: 'Bleu ciel', visuel: IMAGES.chemiseAileBleuCiel },
+      { nom: 'Blanc', visuel: IMAGES.chemiseAileBlanche },
+      { nom: 'Noir', visuel: IMAGES.chemiseAileNoire },
+    ],
+    description:
+      'Chemise à manches longues, épaule ornée d’une aile en perles. Taille unique, disponible en trois coloris : bleu ciel, blanc et noir.',
+  },
   {
     id: 'robe-wax-glamethnik',
     nom: 'Robe unique en wax',
