@@ -165,7 +165,7 @@ export function productSchema(piece: Piece, path: string) {
     '@type': 'Product',
     name: piece.nom,
     description: piece.description,
-    image: `${SITE_CONFIG.url}${piece.visuel.src}`,
+    image: (piece.coloris ?? [{ visuel: piece.visuel }]).map((c) => `${SITE_CONFIG.url}${c.visuel.src}`),
     ...(piece.createur ? { brand: { '@type': 'Brand', name: piece.createur } } : {}),
     offers: {
       '@type': 'Offer',

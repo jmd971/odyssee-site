@@ -24,20 +24,41 @@ export function Nouveautes({ pieces }: { pieces: Piece[] }) {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
           {pieces.map((piece) => (
             <article key={piece.id} id={piece.id} className="scroll-mt-24">
-              <div className="relative aspect-[2/3] overflow-hidden">
-                <Image
-                  src={piece.visuel.src}
-                  alt={piece.visuel.alt}
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 768px) 100vw, 480px"
-                />
-                {piece.visuel.credit && (
-                  <p className="absolute top-0 left-0 bg-noir/70 px-2.5 py-1 font-sans text-[10px] tracking-wide text-or">
-                    {piece.visuel.credit}
-                  </p>
-                )}
-              </div>
+              {piece.coloris ? (
+                <div className="grid grid-cols-3 gap-2">
+                  {piece.coloris.map((c) => (
+                    <figure key={c.nom}>
+                      <div className="relative aspect-[2/3] overflow-hidden">
+                        <Image
+                          src={c.visuel.src}
+                          alt={c.visuel.alt}
+                          fill
+                          className="object-cover"
+                          sizes="(max-width: 768px) 33vw, 160px"
+                        />
+                      </div>
+                      <figcaption className="mt-2 text-center font-sans text-xs uppercase tracking-widest text-blanc-casse/60">
+                        {c.nom}
+                      </figcaption>
+                    </figure>
+                  ))}
+                </div>
+              ) : (
+                <div className="relative aspect-[2/3] overflow-hidden">
+                  <Image
+                    src={piece.visuel.src}
+                    alt={piece.visuel.alt}
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 768px) 100vw, 480px"
+                  />
+                  {piece.visuel.credit && (
+                    <p className="absolute top-0 left-0 bg-noir/70 px-2.5 py-1 font-sans text-[10px] tracking-wide text-or">
+                      {piece.visuel.credit}
+                    </p>
+                  )}
+                </div>
+              )}
 
               <div className="flex items-baseline justify-between gap-4 mt-5">
                 <h3 className="font-serif text-2xl text-blanc-casse">{piece.nom}</h3>
